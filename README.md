@@ -1,3 +1,5 @@
+<img src="./profile.jpg" width="180" align="right" alt="Sushant Bhandekar" />
+
 # Sushant Bhandekar (Chintu)
 
 **Founder & Owner of [ViewNpay](https://viewnpay.in)**
@@ -18,10 +20,3 @@ Group Msg aur Ad Center, sab ek hi jagah.
 - X: (add)
 - Instagram: (add)
 - LinkedIn: (add)
-
-<!--
-Photo lagane ke liye: is repo me profile.jpg upload karo, phir niche wali line ke aage/peeche ke
-comment marks hata do:
-
-<img src="./profile.jpg" width="180" align="right" alt="Sushant Bhandekar" />
--->
